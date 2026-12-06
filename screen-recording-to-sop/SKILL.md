@@ -12,7 +12,7 @@ Turns a narrated screen recording into a step by step SOP (docx and Markdown) an
 - Transcripts may also hold names and numbers. Treat them like the recordings until they are masked.
 - Only finished output (SOP, slides, video) goes to shared places, and only after the checks below pass.
 - Open questions for the staff go to a separate file (to-confirm.md), never inside the SOP.
-- Keep a mistakes log next to the build scripts: where, why missed, how fixed, the rule. Read it before each new SOP and add a row for each new kind of mistake.
+- Keep a mistakes log next to the build scripts: where, why missed, how fixed, the rule. Read it before each new SOP and add a row for each new kind of mistake. Templates for the log and for qa.md are in `templates/` of the repository.
 
 ## Layout
 - Raw: `<raw-root>/<role>/<date>/<ID>_<date time>.mp4`
@@ -86,8 +86,20 @@ Turns a narrated screen recording into a step by step SOP (docx and Markdown) an
 
 10. **Publish and register.** After publishing to an intranet or portal, open the page and compare every image with the file: nothing cropped, all red frames visible. Update the registry.
 
+## Reusing and reshooting frames
+- A frame copied from another SOP keeps its old labels. Redraw them so the label prefix equals the new step number.
+- Frames from older articles are not trusted. Run the scans and the independent check on them again before reuse: old frames tend to hold staff logins, real third parties and numbers behind dialogs.
+- When an old frame is bad, reshoot instead of patching: find the same moment in the raw recording, apply the swap for that screen, carry the red frames over. Keep one swap script per screen of the application, so the same screen is always swapped the same way.
+- Also swap on every frame: title bars of spreadsheets and dialogs, keys and numbers visible behind dialogs, branch addresses and phones of outside organisations, sender names in letters.
+- A recording that shows mail threads or documents full of personal data gets no screenshots: write those steps as text and say so in the source line of the SOP.
+
 ## Editing an existing SOP
-A SOP lives in several places: source, docx and md, the published page, the video. Change all of them in one go, or they drift apart. Re-run steps 5 to 7 for every changed frame.
+A SOP lives in several places: source, docx and md, the published page, the video. Change all of them in one go, or they drift apart.
+1. Edit the source file for each language, then rebuild docx and Markdown from it.
+2. Re-run steps 5 to 7 for every changed frame. Check that the label prefix on every screenshot and slide equals its step number.
+3. Video: re-voice only the steps whose text changed; a change to a screenshot alone needs no new voice. Check video and audio lengths again.
+4. Republish the page, keeping its address, permissions and links. Mark it as not approved until someone has read the new version.
+5. Open the published page once to confirm the change is there, then add a line to the mistakes log or the qa file saying what changed and when.
 
 ## Report back
 What was made and where; what was swapped; open questions; the qa.md result: frames checked, frames fixed, frames NOT CHECKED, findings left open and why. Say plainly if the video was not watched or the published page was not opened: neither counts as checked.

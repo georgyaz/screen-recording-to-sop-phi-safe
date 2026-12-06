@@ -11,7 +11,16 @@ What makes it different from a plain "video to docs" flow:
 
 ## Install
 
-Copy the `screen-recording-to-sop` folder into your Claude skills folder, or upload it as a skill in the Claude app.
+- **Claude Code:** copy the `screen-recording-to-sop` folder to `~/.claude/skills/` (for all projects) or to `.claude/skills/` inside one project.
+- **Claude app:** zip the `screen-recording-to-sop` folder and upload the zip as a skill in the app settings.
+
+Then ask Claude to turn a screen recording into a SOP; the skill is picked up by its description.
+
+## What is in the repository
+
+- `screen-recording-to-sop/SKILL.md`: the method.
+- `templates/qa.md`: the per frame check table the skill writes to `build/qa.md`.
+- `templates/mistakes-log.md`: the log the skill reads before each new SOP.
 
 ## What you need
 
