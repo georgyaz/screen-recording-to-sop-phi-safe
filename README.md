@@ -41,7 +41,7 @@ The skill describes the method. Build scripts are not included: they depend on y
 
 ## Need help putting this to work
 
-I set this method up for a clinic: recordings of staff, SOPs in two languages, training videos and a knowledge base, with every frame checked before it was published. If you want the same for your practice or office, or have a question about the method, [open an issue](https://github.com/georgyaz/screen-recording-to-sop-phi-safe/issues/new) and I will reply there.
+I set this method up for a clinic: recordings of staff, SOPs in two languages, training videos and a knowledge base, with every frame checked before it was published. If you want the same for your practice or office, or have a question about the method, message me on [LinkedIn](https://www.linkedin.com/in/georgy-azgarov/). For questions about the skill itself, [open an issue](https://github.com/georgyaz/screen-recording-to-sop-phi-safe/issues/new).
 
 ## License
 
