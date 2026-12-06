@@ -9,6 +9,8 @@ What makes it different from a plain "video to docs" flow:
 - **Two automatic scans plus an independent check** of every frame before anything is built. A frame that was not opened counts as not checked.
 - **Text follows the frame.** Step text is compared with the screenshot item by item.
 
+![Blur versus swap on an invented screen](docs/blur-vs-swap.png)
+
 ## Install
 
 - **Claude Code:** copy the `screen-recording-to-sop` folder to `~/.claude/skills/` (for all projects) or to `.claude/skills/` inside one project.
@@ -21,6 +23,7 @@ Then ask Claude to turn a screen recording into a SOP; the skill is picked up by
 - `screen-recording-to-sop/SKILL.md`: the method.
 - `templates/qa.md`: the per frame check table the skill writes to `build/qa.md`.
 - `templates/mistakes-log.md`: the log the skill reads before each new SOP.
+- `docs/blur-vs-swap.png`: the example above, drawn by a script, with invented data.
 
 ## What you need
 
