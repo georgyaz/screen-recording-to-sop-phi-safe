@@ -9,9 +9,21 @@ What makes it different from a plain "video to docs" flow:
 - **Two automatic scans plus an independent check** of every frame before anything is built. A frame that was not opened counts as not checked.
 - **Text follows the frame.** Step text is compared with the screenshot item by item.
 
+![Blur versus swap on an invented screen](docs/blur-vs-swap.png)
+
 ## Install
 
-Copy the `screen-recording-to-sop` folder into your Claude skills folder, or upload it as a skill in the Claude app.
+- **Claude Code:** copy the `screen-recording-to-sop` folder to `~/.claude/skills/` (for all projects) or to `.claude/skills/` inside one project.
+- **Claude app:** zip the `screen-recording-to-sop` folder and upload the zip as a skill in the app settings.
+
+Then ask Claude to turn a screen recording into a SOP; the skill is picked up by its description.
+
+## What is in the repository
+
+- `screen-recording-to-sop/SKILL.md`: the method.
+- `templates/qa.md`: the per frame check table the skill writes to `build/qa.md`.
+- `templates/mistakes-log.md`: the log the skill reads before each new SOP.
+- `docs/blur-vs-swap.png`: the example above, drawn by a script, with invented data.
 
 ## What you need
 
@@ -26,6 +38,10 @@ The skill describes the method. Build scripts are not included: they depend on y
 - This repository contains no recordings, screenshots or data from any organisation. All names and numbers in the skill are invented.
 - The skill lowers the risk of exposing personal data. It does not make a process compliant with HIPAA, GDPR or any other privacy law. Your organisation's privacy officer decides what may be recorded, where it is stored and what may be published.
 - Keep raw recordings out of this or any other repository.
+
+## Need help putting this to work
+
+I set this method up for a clinic: recordings of staff, SOPs in two languages, training videos and a knowledge base, with every frame checked before it was published. If you want the same for your practice or office, or have a question about the method, [open an issue](https://github.com/georgyaz/screen-recording-to-sop-phi-safe/issues/new) and I will reply there.
 
 ## License
 
