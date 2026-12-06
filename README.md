@@ -39,6 +39,10 @@ The skill describes the method. Build scripts are not included: they depend on y
 - The skill lowers the risk of exposing personal data. It does not make a process compliant with HIPAA, GDPR or any other privacy law. Your organisation's privacy officer decides what may be recorded, where it is stored and what may be published.
 - Keep raw recordings out of this or any other repository.
 
+## Need help putting this to work
+
+I set this method up for a clinic: recordings of staff, SOPs in two languages, training videos and a knowledge base, with every frame checked before it was published. If you want the same for your practice or office, or have a question about the method, [open an issue](https://github.com/georgyaz/screen-recording-to-sop-phi-safe/issues/new) and I will reply there.
+
 ## License
 
 MIT. See LICENSE.
